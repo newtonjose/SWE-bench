@@ -19,7 +19,7 @@ git clone https://github.com/princeton-nlp/SWE-bench.git
 cd SWE-bench
 
 # Install the package
-pip install -e .
+pip install -e .  # or uv sync
 ```
 
 This will install the package in development mode, allowing you to make changes to the code if needed.
